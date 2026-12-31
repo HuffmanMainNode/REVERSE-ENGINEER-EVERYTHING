@@ -2,6 +2,14 @@
 
 This roadmap is intentionally broad. Work is selected through evidence, feasibility, lawful access, and community need—not simply because a target is prominent.
 
+## Public portfolio — HUFFMANMAINNODE-2027
+
+**Master portfolio:** https://github.com/HuffmanMainNode/HUFFMANMAINNODE-2027
+
+The public portfolio is now established as the master directory for 2027 projects, status definitions, engineering standards, release policy, research pipeline, community participation, and public accountability. It is public by design. It excludes private operational notes and internal records.
+
+The portfolio is not a substitute for project repositories. Each software project retains its own source, tests, documentation, issue history, and releases. The portfolio records links and accurate status.
+
 ## Flagship foundation — OPEN-CAPABILITY-LAB
 
 **Public repository:** [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB)
