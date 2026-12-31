@@ -25,6 +25,17 @@ This is the public intake register. It is not a claim that listed targets have b
 | Constraints | Rights, safety, data, hardware, maintenance |
 | Status | Proposed / Assessing / Researching / Building / Validating / Released |
 
+## Initial flagship project
+
+| Field | Details |
+|---|---|
+| Project | [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB) |
+| Role | Reusable framework for capability investigation and independent reconstruction |
+| Status | Proposed — repository creation not yet verified |
+| Platform direction | Linux-first |
+| First proof | One narrow, independently implemented capability with reproducible tests and a benchmark |
+| Tracking | Public milestones mirrored in the private Base Camp |
+
 ## Current register
 
-No targets have yet been formally assessed. Submit nominations through GitHub Issues.
+No individual commercial or technical target has yet been formally assessed. OPEN-CAPABILITY-LAB is the proposed campaign infrastructure project, not a claim that a specific proprietary product has already been reverse engineered. Submit nominations through GitHub Issues.
