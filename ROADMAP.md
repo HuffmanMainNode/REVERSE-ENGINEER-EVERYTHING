@@ -2,6 +2,22 @@
 
 This roadmap is intentionally broad. Work is selected through evidence, feasibility, lawful access, and community need—not simply because a target is prominent.
 
+## Flagship foundation — OPEN-CAPABILITY-LAB
+
+**Proposed first public repository:** [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB)
+
+Purpose: develop a reusable, Linux-first framework for investigating documented technology capabilities and independently implementing, testing, benchmarking, and releasing legitimate open alternatives.
+
+The repository is intended to provide a repeatable campaign engine:
+1. Investigate public documentation, published research, specifications, and authorized test environments.
+2. Decompose a capability into observable behavior, inputs, outputs, dependencies, and constraints.
+3. Define a capability contract and reproducible acceptance tests.
+4. Build an independent implementation without copying protected source code or confidential material.
+5. Benchmark functionality, performance, resource use, and cost against a documented baseline.
+6. Publish source, evidence, limitations, licensing, and deployment instructions.
+
+**Status:** proposed. Repository creation and implementation are not yet verified. The first release must demonstrate a working, narrow capability rather than claim completion based on documentation alone.
+
 ## Workstream A — Everyday developer capabilities
 
 Investigate coding assistance, code review, debugging, testing, repository intelligence, documentation, API tooling, and development environments.
@@ -51,9 +67,13 @@ Targets are considered using:
 - Maintenance burden and long-term usefulness
 - Relevance to other open-source work
 
+## Campaign tracking rule
+
+Every material project decision, target selection, build milestone, validation result, release, pause, or change in direction must be reflected in this public roadmap and in the private Base Camp execution records. Public entries must distinguish proposed, in-progress, verified, and released work. The private lab may hold operational detail; the public roadmap must contain an accurate public summary and links where appropriate.
+
 ## Current status
 
-**Campaign launch / target selection.** No target is marked complete until a public implementation and evidence of validation exist.
+**Campaign launch / first flagship proposed.** OPEN-CAPABILITY-LAB is the proposed first repository. No target is marked complete until a public implementation and evidence of validation exist.
 
 ## Propose a target
 
