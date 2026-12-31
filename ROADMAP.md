@@ -10,7 +10,11 @@ Purpose: develop a reusable, Linux-first framework for investigating documented 
 
 The initial repository scaffold has been created. It includes a Python CLI for generating and structurally validating capability dossiers, a test suite, Ubuntu-based CI configuration, architecture and methodology documentation, contribution and security guidance, and a project license.
 
-**Current status:** initial implementation committed; CI and test results must be observed before the scaffold is described as validated. No proprietary capability has yet been independently reconstructed. The first demonstration target remains to be selected.
+<badge>Initial CI: passed</badge>
+
+**Validation evidence:** GitHub Actions run [#1](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/actions/runs/53041729284) completed successfully. All three matrix jobs (Python 3.11, 3.12, and 3.13) passed, including the test step.
+
+**Current status:** initial scaffold and automated CI are verified. This is not yet a released product, and no proprietary capability has yet been independently reconstructed. The first demonstration target remains to be selected.
 
 ### Flagship milestones
 
@@ -19,7 +23,8 @@ The initial repository scaffold has been created. It includes a Python CLI for g
 - [x] Add initial dossier generator and structural validator
 - [x] Add automated tests
 - [x] Configure Ubuntu-only CI
-- [ ] Verify CI passes on the default branch
+- [x] Verify CI passes on Python 3.11, 3.12, and 3.13
+- [ ] Run installation and CLI checks in a separate clean Linux environment
 - [ ] Add machine-readable dossier schema and evidence provenance
 - [ ] Select one narrow, high-value capability for reconstruction
 - [ ] Build and validate the first independent implementation
@@ -80,7 +85,7 @@ Every material project decision, target selection, build milestone, validation r
 
 ## Current status
 
-The campaign has moved from repository setup into the first foundational implementation. OPEN-CAPABILITY-LAB has an initial CLI scaffold. CI validation and selection of the first capability target are next. No reverse-engineering target is marked complete until an independent implementation and supporting evidence are publicly available.
+The campaign has moved from repository setup into its first verified engineering scaffold. OPEN-CAPABILITY-LAB's initial automated CI matrix passes on Python 3.11, 3.12, and 3.13 using Ubuntu runners. Next are clean-environment installation checks, structured dossier validation, and selection of the first capability target. No reverse-engineering target is marked complete until an independent implementation and supporting evidence are publicly available.
 
 ## Propose a target
 
