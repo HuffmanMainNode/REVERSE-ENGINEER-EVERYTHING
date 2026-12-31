@@ -8,27 +8,44 @@ This roadmap is intentionally broad. Work is selected through evidence, feasibil
 
 Purpose: develop a reusable, Linux-first framework for investigating documented technology capabilities and independently implementing, testing, benchmarking, and releasing legitimate open alternatives.
 
-The initial repository scaffold has been created. It includes a Python CLI for generating and structurally validating capability dossiers, a test suite, Ubuntu-based CI configuration, architecture and methodology documentation, contribution and security guidance, and a project license.
+### Initial scaffold — verified
 
-<badge>Initial CI: passed</badge>
+The initial repository includes a Python CLI for creating and structurally validating research dossiers, automated tests, Ubuntu CI, and project documentation. The initial CI run [#1](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/actions/runs/53041729284) passed all Python 3.11, 3.12, and 3.13 matrix jobs.
 
-**Validation evidence:** GitHub Actions run [#1](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/actions/runs/53041729284) completed successfully. All three matrix jobs (Python 3.11, 3.12, and 3.13) passed, including the test step.
+### Hardening increment — committed; CI recheck pending
 
-**Current status:** initial scaffold and automated CI are verified. This is not yet a released product, and no proprietary capability has yet been independently reconstructed. The first demonstration target remains to be selected.
+The repository has since received:
+- Safer dossier creation: exclusive file creation, refusal to overwrite existing files and symlinks, restrictive file permissions, and explicit I/O error handling.
+- Additional regression tests for symlink protection and invalid UTF-8.
+- A cryptographic engineering standard covering threat models, vetted primitives, key lifecycle, nonce rules, signature verification, algorithm agility, and adversarial testing.
+- A security assurance pack defining evidence requirements, release gates, failure handling, and supply-chain controls.
+- An evidence provenance data pack for source identity, access basis, claims, confidence, integrity references, and limitations.
+- Expanded CI smoke checks for the installed CLI and dossier lifecycle.
+
+**Verification boundary:** the latest hardening commit is [41eb24f](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/commit/41eb24fb996e25f41884cd4eb29831a75c79d3a1). A matching workflow run was not yet returned when checked. Therefore, this increment is committed but not yet marked CI-verified. The earlier passing run does not validate these later changes.
 
 ### Flagship milestones
 
 - [x] Create public repository
 - [x] Establish initial project documentation and license
 - [x] Add initial dossier generator and structural validator
-- [x] Add automated tests
-- [x] Configure Ubuntu-only CI
-- [x] Verify CI passes on Python 3.11, 3.12, and 3.13
+- [x] Add initial automated tests
+- [x] Verify initial Ubuntu CI matrix on Python 3.11, 3.12, and 3.13
+- [x] Add cryptographic engineering, security assurance, and evidence provenance standards
+- [x] Harden dossier creation and add regression tests
+- [x] Expand CI with installed-command smoke checks
+- [ ] Verify the latest hardening commit in CI and fix any failures
 - [ ] Run installation and CLI checks in a separate clean Linux environment
-- [ ] Add machine-readable dossier schema and evidence provenance
+- [ ] Implement machine-readable dossier schema and evidence provenance validation
 - [ ] Select one narrow, high-value capability for reconstruction
 - [ ] Build and validate the first independent implementation
 - [ ] Publish reproducible benchmark results and a versioned release
+
+## Repository-wide engineering baseline
+
+Every campaign repository must have an explicit threat model, secure defaults, documented data handling, dependency and license review, meaningful negative tests, reproducible build/test instructions, and a complete evidence pack. Cryptography must be designed and reviewed to established standards where relevant; custom cryptographic primitives are prohibited. A project must not add cryptography gratuitously when it does not serve a real security requirement.
+
+A release is blocked by unresolved critical or high-severity defects, failing required checks, unresolved sensitive-data exposure, unclear rights or provenance, or public claims unsupported by evidence. Failures must be recorded, root-caused, fixed, regression-tested, and rerun. A green badge is evidence only for the checks that actually ran, not a security certification.
 
 ## Workstream A — Everyday developer capabilities
 
@@ -68,24 +85,9 @@ Investigate authorized security testing, dependency analysis, software supply-ch
 6. **Release:** publish source, license, installation, tests, and limitations.
 7. **Improve:** accept issues, contributions, independent benchmarks, and alternative implementations.
 
-## Selection criteria
-
-Targets are considered using:
-- Number and type of people who could benefit
-- Severity of the access or cost barrier
-- Feasibility of an independent implementation
-- Technical and legal research constraints
-- Potential to run locally or on modest hardware
-- Maintenance burden and long-term usefulness
-- Relevance to other open-source work
-
 ## Campaign tracking rule
 
 Every material project decision, target selection, build milestone, validation result, release, pause, or change in direction must be reflected in this public roadmap and in the private Base Camp execution records. Public entries must distinguish proposed, in-progress, verified, and released work. The private lab may hold operational detail; the public roadmap must contain an accurate public summary and links where appropriate.
-
-## Current status
-
-The campaign has moved from repository setup into its first verified engineering scaffold. OPEN-CAPABILITY-LAB's initial automated CI matrix passes on Python 3.11, 3.12, and 3.13 using Ubuntu runners. Next are clean-environment installation checks, structured dossier validation, and selection of the first capability target. No reverse-engineering target is marked complete until an independent implementation and supporting evidence are publicly available.
 
 ## Propose a target
 
