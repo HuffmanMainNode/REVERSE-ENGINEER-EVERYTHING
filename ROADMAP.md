@@ -12,7 +12,7 @@ Purpose: develop a reusable, Linux-first framework for investigating documented 
 
 The initial repository includes a Python CLI for creating and structurally validating research dossiers, automated tests, Ubuntu CI, and project documentation. The initial CI run [#1](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/actions/runs/53041729284) passed all Python 3.11, 3.12, and 3.13 matrix jobs.
 
-### Hardening increment — committed; CI recheck pending
+### Hardening increment — CI verified
 
 The repository has since received:
 - Safer dossier creation: exclusive file creation, refusal to overwrite existing files and symlinks, restrictive file permissions, and explicit I/O error handling.
@@ -22,7 +22,7 @@ The repository has since received:
 - An evidence provenance data pack for source identity, access basis, claims, confidence, integrity references, and limitations.
 - Expanded CI smoke checks for the installed CLI and dossier lifecycle.
 
-**Verification boundary:** the latest hardening commit is [41eb24f](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/commit/41eb24fb996e25f41884cd4eb29831a75c79d3a1). A matching workflow run was not yet returned when checked. Therefore, this increment is committed but not yet marked CI-verified. The earlier passing run does not validate these later changes.
+**Verification evidence:** hardening commit [41eb24f](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/commit/41eb24fb996e25f41884cd4eb29831a75c79d3a1) passed GitHub Actions run [#17](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB/actions/runs/53042089767). All three Ubuntu matrix jobs (Python 3.11, 3.12, and 3.13) passed installation, dependency consistency, tests, and installed-command/dossier smoke checks.
 
 ### Flagship milestones
 
@@ -34,7 +34,7 @@ The repository has since received:
 - [x] Add cryptographic engineering, security assurance, and evidence provenance standards
 - [x] Harden dossier creation and add regression tests
 - [x] Expand CI with installed-command smoke checks
-- [ ] Verify the latest hardening commit in CI and fix any failures
+- [x] Verify the latest hardening commit in CI; all matrix jobs and smoke checks passed
 - [ ] Run installation and CLI checks in a separate clean Linux environment
 - [ ] Implement machine-readable dossier schema and evidence provenance validation
 - [ ] Select one narrow, high-value capability for reconstruction
