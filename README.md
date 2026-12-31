@@ -1,2 +1,80 @@
-# REVERSE-ENGINEER-EVERYTHING
-Public 2027 campaign to research, reverse engineer, independently reproduce and open-source technology across AI, software, infrastructure, automation, intelligence and beyond.
+# REVERSE ENGINEER EVERYTHING
+
+**HuffmanMainNode | 2027 Open-Source Campaign**
+
+> Research everything. Reverse engineer what we can lawfully investigate. Open-source what we can independently reproduce.
+
+## The mission
+
+Technology is advancing rapidly, but useful capabilities can remain difficult to access because of high prices, proprietary ecosystems, infrastructure requirements, closed workflows, or specialized expertise.
+
+The 2027 campaign investigates those barriers and works to independently reproduce valuable capabilities as accessible, documented, and maintainable open-source alternatives.
+
+Our scope is technology-wide: AI, software, developer tools, enterprise systems, automation, infrastructure, data, research, interoperability, defensive security, and beyond.
+
+**We are not hacking companies or stealing proprietary work.** We study public information, published research, authorized interfaces, owned test environments, and properly licensed materials. We develop independent implementations and respect applicable rights and licenses.
+
+## What we aim to do
+
+1. Identify technologies and capabilities that are costly or difficult to access.
+2. Research how their publicly observable capabilities and workflows operate.
+3. Document technical barriers, dependencies, and existing alternatives.
+4. Independently implement useful functionality.
+5. Prioritize lightweight, self-hostable, Linux-first deployments.
+6. Publish source, tests, documentation, limitations, and licenses.
+7. Invite developers and innovators to reproduce, improve, and extend the work.
+
+## Research areas
+
+- AI models, local inference, evaluation, and routing
+- Agents, memory, orchestration, and swarm technology
+- Coding assistants, code review, testing, and developer tooling
+- Enterprise automation and workflow systems
+- Cloud, infrastructure, deployment, and observability
+- Data processing, analytics, and research platforms
+- APIs, protocols, interoperability, and file formats
+- Defensive security and software supply-chain tooling
+- Hardware interfaces and documented technical standards
+- Any other technology where independent implementation can expand access
+
+## How a target becomes a release
+
+**Discover → Research → Decompose → Benchmark → Independently Implement → Validate → Review → Release**
+
+Every project should explain the problem, its research basis, what was independently built, how to reproduce the results, what remains incomplete, and which license governs the release.
+
+## Community participation
+
+We welcome target nominations, technical research, implementation proposals, testing, documentation, translations, and independent alternatives. Constructive criticism and reproducible evidence are encouraged.
+
+When proposing a target, include:
+- The product or capability
+- The user problem or access barrier
+- Public documentation or other lawful research sources
+- What an independent implementation should achieve
+
+## Operating principles
+
+- Linux-first; portable and self-hostable where practical
+- Lightweight dependencies and transparent resource requirements
+- No mandatory dependence on HuffmanMainNode-hosted infrastructure
+- No unauthorized access, credential theft, or confidential data extraction
+- Respect for licenses, attribution, privacy, and third-party rights
+- Honest benchmarks, limitations, and release status
+- Security review before publication
+
+## Progress
+
+This repository is the public campaign roadmap and community entry point. Research targets and releases will be added as they are selected and verified. A target nomination is not a claim that an implementation exists.
+
+## Headquarters
+
+Campaign engineering and internal planning: [REVERSE-ENGINEERING-BASE-CAMP](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-BASE-CAMP)
+
+## Join the work
+
+Open an issue with a target nomination, research lead, reproducible test, or contribution proposal. Help make powerful capabilities more accessible.
+
+**REVERSE ENGINEER EVERYTHING. OPEN SOURCE EVERYTHING WE CAN.**
+
+*HuffmanMainNode — Build Outside the Gate.*
