@@ -4,19 +4,26 @@ This roadmap is intentionally broad. Work is selected through evidence, feasibil
 
 ## Flagship foundation — OPEN-CAPABILITY-LAB
 
-**Proposed first public repository:** [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB)
+**Public repository:** [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB)
 
 Purpose: develop a reusable, Linux-first framework for investigating documented technology capabilities and independently implementing, testing, benchmarking, and releasing legitimate open alternatives.
 
-The repository is intended to provide a repeatable campaign engine:
-1. Investigate public documentation, published research, specifications, and authorized test environments.
-2. Decompose a capability into observable behavior, inputs, outputs, dependencies, and constraints.
-3. Define a capability contract and reproducible acceptance tests.
-4. Build an independent implementation without copying protected source code or confidential material.
-5. Benchmark functionality, performance, resource use, and cost against a documented baseline.
-6. Publish source, evidence, limitations, licensing, and deployment instructions.
+The initial repository scaffold has been created. It includes a Python CLI for generating and structurally validating capability dossiers, a test suite, Ubuntu-based CI configuration, architecture and methodology documentation, contribution and security guidance, and a project license.
 
-**Status:** proposed. Repository creation and implementation are not yet verified. The first release must demonstrate a working, narrow capability rather than claim completion based on documentation alone.
+**Current status:** initial implementation committed; CI and test results must be observed before the scaffold is described as validated. No proprietary capability has yet been independently reconstructed. The first demonstration target remains to be selected.
+
+### Flagship milestones
+
+- [x] Create public repository
+- [x] Establish initial project documentation and license
+- [x] Add initial dossier generator and structural validator
+- [x] Add automated tests
+- [x] Configure Ubuntu-only CI
+- [ ] Verify CI passes on the default branch
+- [ ] Add machine-readable dossier schema and evidence provenance
+- [ ] Select one narrow, high-value capability for reconstruction
+- [ ] Build and validate the first independent implementation
+- [ ] Publish reproducible benchmark results and a versioned release
 
 ## Workstream A — Everyday developer capabilities
 
@@ -73,7 +80,7 @@ Every material project decision, target selection, build milestone, validation r
 
 ## Current status
 
-**Campaign launch / first flagship proposed.** OPEN-CAPABILITY-LAB is the proposed first repository. No target is marked complete until a public implementation and evidence of validation exist.
+The campaign has moved from repository setup into the first foundational implementation. OPEN-CAPABILITY-LAB has an initial CLI scaffold. CI validation and selection of the first capability target are next. No reverse-engineering target is marked complete until an independent implementation and supporting evidence are publicly available.
 
 ## Propose a target
 
