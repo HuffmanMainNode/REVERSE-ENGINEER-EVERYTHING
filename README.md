@@ -63,9 +63,17 @@ When proposing a target, include:
 - Honest benchmarks, limitations, and release status
 - Security review before publication
 
-## Progress
+## Current workstreams
 
-This repository is the public campaign roadmap and community entry point. Research targets and releases will be added as they are selected and verified. A target nomination is not a claim that an implementation exists.
+| Workstream | Repository | Current state |
+|---|---|---|
+| Capability research framework | [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB) | Scaffold and CI verified; first capability reconstruction remains open. |
+| Research grid | [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Python CLI and tests; latest observed CI run passed. |
+| Target registry | [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Local registry validator and initial CI passed. |
+| Distributed agent fabric | [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Architecture documentation only; runtime not released. |
+| Reverse-engineering workbench | [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | Pre-alpha design PR; no public analysis engine. [EGIR research specification](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/blob/bootstrap/public-foundation/docs/RECONSTRUCTION-ALGORITHM.md). |
+
+This repository is the public campaign roadmap and community entry point. The workstream table distinguishes implemented tooling, documentation-only projects, and unreleased research. Research targets and releases will be added as they are selected and verified. A target nomination is not a claim that an implementation exists.
 
 ## Headquarters
 
