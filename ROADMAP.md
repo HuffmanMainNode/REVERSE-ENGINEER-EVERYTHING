@@ -137,3 +137,23 @@ Core requirements:
 Implementation must extend the existing ZERG Task Contracts, Hive Core, Resource Governor, Observatory, OIX, and Open-Swarm foundations after an interface consolidation audit. Avoid a second competing scheduler.
 
 **Current status:** architecture/documentation only. No enterprise team runtime, scheduler expansion, or social adapter has been implemented. ODAF still lacks an OSI-approved license; license selection and third-party notice review are prerequisites to describing it as open-source redistribution-ready.
+
+
+## Community operations and developer-team communications
+
+The OIX shared layer now has a bounded community message normalizer, reusable webhook verification primitives for Discord/Telegram/X, and a local SQLite review inbox. The public design and limits are documented in [OIX Community Channel Adapters](https://github.com/HuffmanMainNode/Open-Intelligence-Exchange/blob/main/docs/COMMUNITY-CHANNEL-ADAPTERS.md).
+
+Implemented in the current working branch, pending exact-head CI:
+- Discord HTTP interaction Ed25519 signature verification and timestamp freshness.
+- Telegram webhook secret-token constant-time comparison.
+- X raw-body HMAC verification and signed CRC challenge validation.
+- Idempotent local community inbox with pending/approved/rejected review states.
+- Every normalized message remains untrusted and execution-disabled, even after review approval.
+
+Not yet implemented:
+- Live HTTP webhook server, Discord PING/PONG endpoint, Telegram webhook/polling service, X webhook endpoint.
+- Authenticated moderator identity and role-based moderation.
+- Platform event replay/deduplication integration and attachment handling.
+- Outbound notifications or publishing adapters.
+
+X API access is pay-per-use under current official pricing. The platform must keep X API automation optional and preserve a manual, human-approved publishing path. Discord and Telegram bot credentials are operator-managed secrets and must never enter repository content or task prompts.
