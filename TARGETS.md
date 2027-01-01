@@ -43,7 +43,7 @@ These repositories provide campaign infrastructure and research workstreams. The
 | Workstream | Repository | Verified public state |
 |---|---|---|
 | Research workflow | [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Python CLI and registry tests; 1 MiB bounded record reads, duplicate-key rejection, final-component no-follow open where supported, modification checks, and strict HTTP(S) URL validation; Linux/Windows Python 3.10–3.12 matrix passed [run #53084336662](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53084336662). |
-| Target registry | [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Local validator with strict URL/date/symlink validation, duplicate-key rejection, and bounded reads (1 MiB + 1 byte); Linux/Windows Python 3.11–3.13 matrix passed [run #53084292196](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084292196); no automated collection or multi-user service. |
+| Target registry | [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Local validator with descriptor-based bounded reads (1 MiB), final-component no-follow open where supported, regular-file and modification checks, duplicate-key rejection, and strict URL/date validation; Linux/Windows Python 3.11–3.13 matrix passed [run #53084911647](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084911647); no automated collection or multi-user service. |
 | Distributed agent architecture | [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Architecture and ecosystem documentation; no runtime released. |
 | Binary reverse-engineering workbench | [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | Pre-alpha design PR; EGIR and benchmark methodology specifications only; no analysis engine released. |
 
@@ -71,3 +71,8 @@ No individual commercial or technical product target has yet been formally asses
 The research and target registries received additional untrusted-input hardening. The exact Linux/Windows CI runs linked above passed their configured Python matrices. These checks establish the behavior exercised by those tests; they do not establish that registry contents are true, that target access is authorized, or that every filesystem race is eliminated.
 
 The ZERG evidence links above now point to the newer recorded Linux/Windows Python 3.11–3.13 matrix runs. Their roles remain distinct: contract validation, local SQLite scheduling, and local process supervision. Together they are not yet a distributed swarm.
+
+
+### Target registry intake hardening — latest verification
+
+The target registry now opens records through a file descriptor, requests no-follow behavior where the platform supports it, confirms the opened object is a regular file, reads at most the configured 1 MiB bound plus one byte, and checks size/modification metadata before accepting the bytes. Exact-head run #53084911647 passed all six Linux/Windows Python 3.11–3.13 jobs. This reduces final-component link and oversized-input risks; it is not a claim that every parent-path or filesystem race is eliminated.
