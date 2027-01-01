@@ -77,7 +77,9 @@ This repository is the public campaign roadmap and community entry point. The wo
 
 ## Headquarters
 
-Campaign engineering and internal planning: [REVERSE-ENGINEERING-BASE-CAMP](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-BASE-CAMP)
+Public engineering navigation and verified status: [HUFFMANMAINNODE-2027 — Public Engineering Base Camp](https://github.com/HuffmanMainNode/HUFFMANMAINNODE-2027/blob/main/PUBLIC-ENGINEERING-BASE-CAMP.md)
+
+Private campaign engineering and internal planning: [REVERSE-ENGINEERING-BASE-CAMP](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-BASE-CAMP) (private repository; internal materials are not public).
 
 ## Join the work
 
