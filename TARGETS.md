@@ -61,9 +61,15 @@ These are separate reusable infrastructure components. They do not yet form a ne
 
 The private Base Camp integration map records the current component boundaries and HRI integration sequence. Public status remains limited to what is verified.
 
-## Current register
+## Active target — T-0002
 
-No individual commercial or technical product target has yet been formally assessed. The repositories above are campaign infrastructure and research workstreams, not completed target reconstructions. Submit target nominations through GitHub Issues.
+**Accessible multi-engine binary analysis workbench** is now in RESEARCHING status. The study uses public official documentation for IDA Pro, Ghidra, and Rizin to define a lawful capability map and independent implementation requirements. It does not claim a completed reconstruction or product parity.
+
+- [Machine-readable record](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/blob/main/examples/targets/T-0002.json)
+- [Research dossier](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/blob/main/docs/T-0002-BINARY-ANALYSIS-WORKBENCH.md)
+- [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) is the implementation workstream; its public alpha intake code is under PR review.
+
+Other repositories listed above remain infrastructure or research workstreams, not completed target reconstructions. Submit additional nominations through GitHub Issues.
 
 
 ## 2026-12-31 verification refresh
