@@ -100,3 +100,15 @@ Every material project decision, target selection, build milestone, validation r
 ## Propose a target
 
 Open a GitHub issue describing the product or capability, the problem it creates for users, public research sources, and the behavior an open implementation should provide.
+
+
+## 2026-12-31 verification update
+
+The public project index and target register were refreshed with newer evidence:
+
+- OPEN-RESEARCH-GRID commit `6df1935a1706516714c71a3c0423240f27b8e775` passed run [#53084336662](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53084336662): six Linux/Windows jobs across Python 3.10–3.12. The registry now bounds JSON reads to 1 MiB, rejects duplicate keys, uses a no-follow final-component open where supported, checks record metadata for changes during reads, and validates HTTP(S) source URLs more strictly.
+- REVERSE-ENGINEERING-TARGETS commit `7b904285f639ca9a7e3b36a188953868544009a2` passed run [#53084292196](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084292196): six Linux/Windows jobs across Python 3.11–3.13. The registry rejects duplicate JSON keys and reads at most 1 MiB + 1 byte before rejecting oversized records.
+- ZERG Task Contracts, Hive Core, and Resource Governor now link to newer Linux/Windows Python 3.11–3.13 matrix runs #53082729954, #53082734018, and #53082738476 in the public project index and target register.
+- HRI's public repository remains pre-alpha design/documentation-only. Private parser work is not represented as a public implementation or release.
+
+These results verify the tested registry behaviors only. They do not prove that submitted research claims are true, eliminate every filesystem race, authorize target access, or turn the ZERG local components into a distributed network.
