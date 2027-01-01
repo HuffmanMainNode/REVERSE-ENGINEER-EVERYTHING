@@ -42,10 +42,24 @@ These repositories provide campaign infrastructure and research workstreams. The
 
 | Workstream | Repository | Verified public state |
 |---|---|---|
-| Research workflow | [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Python CLI and registry tests; latest observed CI run passed. |
-| Target registry | [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Local validator and initial CI passed; no automated collection or multi-user service. |
+| Research workflow | [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Python CLI and registry tests; atomic exclusive target creation and symlink protections added; Linux/Windows matrix verified. |
+| Target registry | [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Local validator with strict URL/date/symlink validation; Linux/Windows matrix verified; no automated collection or multi-user service. |
 | Distributed agent architecture | [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Architecture and ecosystem documentation; no runtime released. |
-| Binary reverse-engineering workbench | [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | Pre-alpha design PR; EGIR algorithm specification only; no analysis engine released. |
+| Binary reverse-engineering workbench | [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | Pre-alpha design PR; EGIR and benchmark methodology specifications only; no analysis engine released. |
+
+### Existing ZERG execution foundations
+
+These are separate reusable infrastructure components. They do not yet form a networked, decentralized swarm.
+
+| Component | Repository | Verified public state |
+|---|---|---|
+| Task contracts | [ZERG-TASK-CONTRACTS](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS) | JSON Schema contract/receipt validation and write-conflict checks; Linux/Windows Python 3.11–3.13 matrix passed all six jobs: [run #53075893393](https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/actions/runs/53075893393). |
+| Local scheduler | [ZERG-HIVE-CORE](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE) | SQLite task queue, worker registry, dependencies, leases, conflict-aware claims, signed receipt acceptance; Linux/Windows Python 3.11–3.13 matrix passed all six jobs: [run #53075898258](https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/actions/runs/53075898258). Not a peer-to-peer network. |
+| Process supervision | [ZERG-RESOURCE-GOVERNOR](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR) | Local subprocess wall-clock supervision and POSIX CPU/address-space limits; Linux/Windows Python 3.11–3.13 matrix passed all six jobs: [run #53076008106](https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/actions/runs/53076008106). Windows hard CPU/memory limits, filesystem isolation, and network egress controls are not implemented. |
+| Agent continuity | [ZERG-AGENT-CONTINUITY-CENTER](https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER) | Schema and documentation foundation; no executable continuity service in the inspected tree. |
+| Worker kit | [ZERG-WORKER-KIT](https://github.com/HuffmanMainNode/ZERG-WORKER-KIT) | Skill/manifest schemas and examples; no worker runtime in the inspected tree. |
+
+The private Base Camp integration map records the current component boundaries and HRI integration sequence. Public status remains limited to what is verified.
 
 ## Current register
 
