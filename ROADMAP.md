@@ -117,3 +117,23 @@ These results verify the tested registry behaviors only. They do not prove that 
 ### Target registry follow-up — exact-head verification
 
 The target registry advanced again after the earlier public status update. Commit `83debe01dc6957d7834c8e268f71d216944f31e8` uses descriptor-based bounded reads, requests final-component no-follow opening where supported, checks regular-file status and modification metadata, and rejects duplicate JSON keys. Exact-head CI [#53084911647](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084911647) passed all six Linux/Windows Python 3.11–3.13 jobs. The change reduces final-component link and input-size risks but does not prove every parent-path or filesystem race is eliminated.
+
+
+## Open development team program
+
+The OPEN-DISTRIBUTED-AGENT-FABRIC workstream now has a published operating-model specification: [Open Development Team Operating System](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC/blob/main/docs/OPEN-DEVELOPMENT-TEAM-OPERATING-SYSTEM.md).
+
+The objective is an open, self-hostable engineering organization for human developers and transparent agent workers—not an agent marketplace. It defines specialist work cells across architecture, product intake, engineering, DevOps, security, cryptography, QA, independent review, documentation, community, release/supply chain, and reliability/agent care.
+
+Core requirements:
+- Capability-aware and explainable task allocation, concurrency control, queue fairness, cooldown, maintenance, handoff, and quarantine.
+- Task contracts with acceptance criteria, budgets, permissions, evidence, and review gates.
+- Independent code review and release verification; no agent can self-approve protected work.
+- Linux-first reproducible DevOps, test evidence, SBOM, provenance, checksums, and rollback.
+- Discord and Telegram for community/support workflows; X for human-approved outbound announcements. These adapters cannot bypass internal authorization or trigger arbitrary execution.
+- Honest identity: agents are disclosed as agents and never impersonate human developers.
+- Provider independence and self-hostable/local options; no mandatory paid orchestration platform.
+
+Implementation must extend the existing ZERG Task Contracts, Hive Core, Resource Governor, Observatory, OIX, and Open-Swarm foundations after an interface consolidation audit. Avoid a second competing scheduler.
+
+**Current status:** architecture/documentation only. No enterprise team runtime, scheduler expansion, or social adapter has been implemented. ODAF still lacks an OSI-approved license; license selection and third-party notice review are prerequisites to describing it as open-source redistribution-ready.
