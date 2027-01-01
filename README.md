@@ -68,8 +68,8 @@ When proposing a target, include:
 | Workstream | Repository | Current state |
 |---|---|---|
 | Capability research framework | [OPEN-CAPABILITY-LAB](https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB) | Scaffold and CI verified; first capability reconstruction remains open. |
-| Research grid | [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Python CLI and tests; Linux + Windows matrix passed (Python 3.10–3.12). |
-| Target registry | [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Local registry validator and tests; Linux + Windows matrix passed (Python 3.11–3.13). |
+| Research grid | [OPEN-RESEARCH-GRID](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID) | Python CLI and tests; bounded JSON intake, duplicate-key rejection, no-follow final-component open where supported, modification checks, and stricter URL validation; Linux + Windows Python 3.10–3.12 passed [run #53084336662](https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID/actions/runs/53084336662). |
+| Target registry | [REVERSE-ENGINEERING-TARGETS](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS) | Local registry validator with duplicate-key rejection and bounded JSON reads; Linux + Windows Python 3.11–3.13 passed [run #53084292196](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084292196). |
 | Distributed agent fabric | [OPEN-DISTRIBUTED-AGENT-FABRIC](https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC) | Architecture documentation only; runtime not released. |
 | Reverse-engineering workbench | [Huffman Reverse Intelligence](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence) | Pre-alpha design PR; Linux + Windows documentation checks passed; no public analysis engine. [EGIR research specification](https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence/blob/bootstrap/public-foundation/docs/RECONSTRUCTION-ALGORITHM.md). |
 
