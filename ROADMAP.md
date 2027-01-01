@@ -112,3 +112,8 @@ The public project index and target register were refreshed with newer evidence:
 - HRI's public repository remains pre-alpha design/documentation-only. Private parser work is not represented as a public implementation or release.
 
 These results verify the tested registry behaviors only. They do not prove that submitted research claims are true, eliminate every filesystem race, authorize target access, or turn the ZERG local components into a distributed network.
+
+
+### Target registry follow-up — exact-head verification
+
+The target registry advanced again after the earlier public status update. Commit `83debe01dc6957d7834c8e268f71d216944f31e8` uses descriptor-based bounded reads, requests final-component no-follow opening where supported, checks regular-file status and modification metadata, and rejects duplicate JSON keys. Exact-head CI [#53084911647](https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS/actions/runs/53084911647) passed all six Linux/Windows Python 3.11–3.13 jobs. The change reduces final-component link and input-size risks but does not prove every parent-path or filesystem race is eliminated.
